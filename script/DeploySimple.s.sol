@@ -2,6 +2,7 @@ pragma solidity ^0.8.24;
 
 import "forge-std/Script.sol";
 import "../src/SimpleUCT.sol";
+import "../src/SimpleCredential.sol";
 
 contract DeploySimple is Script {
     function run() external {
